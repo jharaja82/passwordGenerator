@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+
+    <!-- Font Awesome (IMPORTANT) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Password Generator</h1>
+
+    <!-- Input + Copy Icon -->
+    <div class="inputBox">
+        <input type="text" class="passBox" id="passbox" disabled>
+
+        <!-- COPY ICON 🔥 -->
+        <span id="copyIcon">
+            <i class="fa-regular fa-copy"></i>
+        </span>
+    </div>
+
+    <input type="range" min="1" max="30" value="8" id="inputSlider">
+
+    <div class="row">
+        <p>Password Length</p>
+        <span id="sliderValue">8</span>
+    </div>
+
+    <div class="row">
+        <label>Include Lowercase Letters (a-z)</label>
+        <input type="checkbox" id="lowercase" checked>
+    </div>
+
+    <div class="row">
+        <label>Include Uppercase Letters (A-Z)</label>
+        <input type="checkbox" id="uppercase">
+    </div>
+
+    <div class="row">
+        <label>Include Numbers (0-9)</label>
+        <input type="checkbox" id="numbers">
+    </div>
+
+    <div class="row">
+        <label>Include Symbols (!@#$%^&*())</label>
+        <input type="checkbox" id="symbols">
+    </div>
+
+    <button class="genbtn" id="genBtn">Generate Password</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
